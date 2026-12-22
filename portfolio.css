@@ -71,6 +71,9 @@ h2 { font-size: clamp(1.9rem, 3.5vw, 2.6rem); color: var(--main); }
 }
 .hero h1 { font-size: clamp(2.4rem, 5.4vw, 4.4rem); line-height: 1.02; letter-spacing: -0.035em; }
 .hero p { margin-top: 1.5rem; max-width: 34em; font-size: 1.25rem; color: var(--muted); }
+.hero-facts { margin-top: 1.25rem; font-size: 1.25rem; }
+.hero-facts div { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); padding-block: 0.3rem; }
+.hero-facts dt { color: var(--main); font-weight: 600; }
 .hero-photo { width: 100%; border-radius: 6px; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 2rem; }
 
@@ -125,6 +128,13 @@ h2 { font-size: clamp(1.9rem, 3.5vw, 2.6rem); color: var(--main); }
 .row-tech, .path p, .path-date { color: var(--muted); }
 .skills div, .path li { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); }
 .skills dt { font-weight: 700; }
+.skills ul { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.skills li { padding: 0.15rem 0.7rem; border-radius: 6px; background: var(--bar); border: 1px solid var(--line); }
+
+.languages-title { margin-top: 3rem; font-size: 1.5rem; }
+.languages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.25rem 1.5rem; margin-top: 1.25rem; }
+.languages dt { font-size: 1.25rem; font-weight: 700; }
+.languages dd { color: var(--muted); line-height: 1.35; }
 
 /* Contact */
 .contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem clamp(2rem, 6vw, 5rem); }
@@ -150,12 +160,16 @@ h2 { font-size: clamp(1.9rem, 3.5vw, 2.6rem); color: var(--main); }
 @media (max-width: 56rem) {
     .project-inner, .contact { grid-template-columns: minmax(0, 1fr); }
     .rows li { grid-template-columns: minmax(0, 1fr); }
+    .languages { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (max-width: 40rem) {
     html { scroll-padding-top: 7rem; }
     .hero { grid-template-columns: minmax(0, 1fr); }
     .hero-photo { max-width: 15rem; }
+    .site-header ul { gap: 2.5vw; font-size: clamp(0.75rem, 3.6vw, 1rem); }
+    .languages { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .languages div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-block: 0.6rem; border-top: 1px solid var(--line); }
     .skills div, .path li { grid-template-columns: minmax(0, 1fr); }
     /* Deux écrans lisibles plutôt que trois minuscules */
     .phones { grid-template-columns: repeat(2, minmax(0, 1fr)); }
